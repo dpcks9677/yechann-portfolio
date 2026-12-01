@@ -24,4 +24,9 @@ figcaption{font-size:13.5px;color:var(--n700);margin-top:8px;line-height:1.5}
 .tg i.e{background:#201e1d;border-radius:50%}
 .legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:18px;font-size:13px;color:var(--n700)}
 .legend b{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:6px;border:1px solid var(--n400)}
+.jd-body{padding:0 0 32px}
+.jd-body>.intro:first-child{margin-top:0}
+.jd-body .grids{margin-top:18px}
+#test .team-table td:nth-child(2){width:60%}
 @media (max-width:900px){.row2{grid-template-columns:minmax(0,1fr)}.gallery,.gallery.two{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){.team-table{min-width:0}.team-table th,.team-table td{padding:12px 6px;font-size:13px;word-break:keep-all;overflow-wrap:anywhere}#test .team-table td:nth-child(2){width:55%}#test .team-table th:last-child,#test .team-table td:last-child{white-space:nowrap}#test .team-table td:first-child{white-space:normal}}
