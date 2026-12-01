@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pawntom — 김예찬</title>
+<meta name="description" content="3D 체스 핵 앤 슬래시 Pawntom. 기획을 AI와 함께 플레이 가능한 결과물까지 끌고 가고 직접 검수한 기록입니다.">
+<meta property="og:title" content="Pawntom — 김예찬">
+<meta property="og:description" content="PM · 총괄 기획 · 전투와 보스전 설계 · 연출 디렉팅">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="pawntom.css">
+</head>
+<body>
+<div class="shell" id="top">
+
+<header class="nav">
+  <a href="../../index.html" class="nav-brand">김예찬 <span>/ Project</span></a>
+  <nav class="nav-links"><a href="../../index.html#work">← Work</a><a href="#cases">사례</a><a href="#made">결과물</a><a href="#ai">AI 활용</a></nav>
+</header>
+
+<section class="hero proj-hero has-bg" style="background-image:url(../../images/pawntom/hero.jpg)">
+  <div class="kicker">TEAM PROJECT · 4인 · 2026.11.09 — 12.01 · Unity 6</div>
+  <h1>Pawntom</h1>
+  <p>화이트 폰 하나로 검은 기물 부대를 쓸어내고 25웨이브 끝의 블랙 킹을 쓰러뜨리는 3D 체스 핵 앤 슬래시입니다.<br><b>기획을 AI와 함께 플레이 가능한 결과물까지 끌고 가고, 직접 검수했습니다.</b></p>
+  <div class="tags role-tags"><span class="tag tag-role">PM</span><span class="tag tag-role">총괄 기획 (GDD)</span><span class="tag tag-role">전투 · 보스전 설계</span><span class="tag tag-role">VFX · 모델 · 맵 디렉팅</span><span class="tag tag-role">사운드 · BGM</span></div>
+  <div class="btn-row"><a class="btn btn-primary" href="boss.html">보스전 재설계</a><a class="btn" href="combat.html">전투 시스템</a></div>
+</section>
+
+<section class="section play" id="trailer">
+  <div class="kicker">TRAILER</div>
+  <div class="play-trailer">
+    <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/RTT-oQmTq7U" title="Pawntom 트레일러" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <p class="meta"><a class="link" href="https://youtu.be/RTT-oQmTq7U" target="_blank" rel="noopener">YouTube에서 보기 ↗</a></p>
+  </div>
+</section>
+
+<section class="section" id="cases">
+  <div class="kicker">CASES</div>
+  <h2 class="title-sm">깊게 다룬 두 가지</h2>
+  <div class="wk">
+    <a class="wk-card" href="combat.html">
+      <div class="wk-img"><img src="../../images/pawntom/skill-knight.jpg" alt="나이트 도약 칸 선택 화면"></div>
+      <div class="wk-body">
+        <span class="yr">CASE 01</span>
+        <h3 class="wt">전투 시스템</h3>
+        <p class="wd">자유롭게 달리다가, 스킬을 쓰는 순간에만 체스 행마가 들어오는 전투. 규칙과 칸 범위, 만들면서 바꾼 점.</p>
+        <span class="go">자세히 보기 →</span>
+      </div>
+    </a>
+    <a class="wk-card" href="boss.html">
+      <div class="wk-img"><img src="../../images/pawntom/boss-knight.jpg" alt="나이트 보스 전투 화면"></div>
+      <div class="wk-body">
+        <span class="yr">CASE 02</span>
+        <h3 class="wt">보스전 재설계</h3>
+        <p class="wd">여러 기물의 진형전을 예고를 읽고 공략하는 거대 보스전으로. 원안부터 구현 중의 결정, 플레이테스트까지.</p>
+        <span class="go">자세히 보기 →</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="section" id="made">
+  <div class="kicker">PLAN → RESULT</div>
+  <h2 class="title-sm">결과물까지 끌고 간 것</h2>
+  <p class="intro">방향과 레퍼런스를 정하고, 어떤 방식으로 만들지 설계하고, 결과를 게임에서 보고 다시 지시했습니다. 코드와 에셋 생성은 AI 코딩 도구가 맡았습니다.</p>
+
+  <div class="row2" style="margin-top:28px">
+    <div>
+      <h4>보스 VFX</h4>
+      <p><b>정한 것.</b> 칸 단위로 맞는 게임이므로 이펙트의 테두리가 곧 맞는 선이어야 합니다. 터지는 순간이 가장 밝고, 다음 예고를 가리지 않게 빛은 빨리 빼고 먼지와 자국만 남깁니다.</p>
+      <p><b>나눈 것.</b> 눈을 끄는 빛 층과 무게를 주는 흙먼지·파편 층을 함께 쓰고, 보스마다 색을 달리했습니다.</p>
+    </div>
+    <div class="gallery two" style="margin-top:0">
+      <figure><video src="../../images/pawntom/boss-knight.mp4" poster="../../images/pawntom/boss-knight.jpg" autoplay muted loop playsinline preload="metadata" aria-label="나이트 말발굽 자국"></video><figcaption>나이트 · 말발굽 자국</figcaption></figure>
+      <figure><video src="../../images/pawntom/boss-bishop.mp4" poster="../../images/pawntom/boss-bishop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="비숍 반사 돌진"></video><figcaption>비숍 · 반사 돌진</figcaption></figure>
+      <figure><video src="../../images/pawntom/boss-rook.mp4" poster="../../images/pawntom/boss-rook.jpg" autoplay muted loop playsinline preload="metadata" aria-label="룩 종횡무진"></video><figcaption>룩 · 종횡무진</figcaption></figure>
+      <figure><video src="../../images/pawntom/boss-queen.mp4" poster="../../images/pawntom/boss-queen.jpg" autoplay muted loop playsinline preload="metadata" aria-label="퀸 어택"></video><figcaption>퀸 · 퀸 어택</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="row2">
+    <div>
+      <h4>모델 · 맵</h4>
+      <p><b>정한 것.</b> 로우폴리로 분위기를 맞추고, 어두운 테마에서도 기물이 보이도록 진한 외곽선과 카툰 셰이더를 씁니다.</p>
+      <p><b>만드는 방식.</b> Blender를 Python 스크립트로 다룹니다. 손으로 고친 파일이 아니라 스크립트가 원본이라, 수치를 바꿔 다시 실행하면 같은 모델이 갱신됩니다.</p>
+    </div>
+    <div>
+      <img class="wide" src="../../images/pawntom/pieces.jpg" alt="주인공 변신 기물 모델" loading="lazy">
+      <div class="gallery">
+        <figure><img src="../../images/pawntom/map-forest.jpg" alt="숲 지형" loading="lazy"><figcaption>숲</figcaption></figure>
+        <figure><img src="../../images/pawntom/map-ruins.jpg" alt="폐허 지형" loading="lazy"><figcaption>폐허</figcaption></figure>
+        <figure><img src="../../images/pawntom/map-cave.jpg" alt="동굴 지형" loading="lazy"><figcaption>동굴</figcaption></figure>
+        <figure><img src="../../images/pawntom/map-battlefield.jpg" alt="전장 지형" loading="lazy"><figcaption>전장</figcaption></figure>
+        <figure><img src="../../images/pawntom/map-castle.jpg" alt="성 지형" loading="lazy"><figcaption>성</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="row2">
+    <div>
+      <h4>사운드 · BGM</h4>
+      <p><b>정한 것.</b> 전투가 커질수록 악기가 쌓이는 레이어 BGM. 무료 가상 악기 팩을 골라 코드 진행과 디테일을 정했습니다.</p>
+      <p><b>직접 한 것.</b> 생성한 음원을 듣고 고른 뒤, 실제 악기 연주를 녹음해 리듬을 고쳤습니다.</p>
+    </div>
+    <div class="team-wrap" style="margin-top:0"><table class="team-table" style="min-width:0">
+      <thead><tr><th>층</th><th>들리는 때</th></tr></thead>
+      <tbody>
+        <tr><td>리듬 · 베이스</td><td>항상</td></tr>
+        <tr><td>화음</td><td>같은 맵 구간의 3번째 웨이브부터</td></tr>
+        <tr><td>선율 · 위기 · 북 · 기타</td><td>보스전과 최종전</td></tr>
+        <tr><td>템포</td><td>구간마다 100 → 140 BPM. 적의 행동 박자와 한 시계를 씁니다</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section" id="ai">
+  <div class="kicker">AI WORKFLOW</div>
+  <h2 class="title-sm">내가 정한 것, AI에 맡긴 것</h2>
+  <p class="intro">구현 코드를 직접 다 짜지 않았습니다. 대신 무엇을 만들지 정하고, 확인할 기준을 세우고, 결과를 보고 다시 지시하는 일을 맡았습니다. 도구는 주로 Claude Code입니다.</p>
+  <div class="team-wrap"><table class="team-table">
+    <thead><tr><th>영역</th><th>내가 한 일</th><th>AI가 한 일</th></tr></thead>
+    <tbody>
+      <tr><td><b>기획</b></td><td>초안 작성과 모든 결정</td><td>질문을 던져 빈틈 드러내기, 문서 정리</td></tr>
+      <tr><td><b>VFX</b></td><td>방향·레퍼런스, 제작 방식 설계, 검수</td><td>셰이더·파티클·코드 구현</td></tr>
+      <tr><td><b>모델 · 맵</b></td><td>방향·레퍼런스, 스크립트 제작 방식 설계, 검수</td><td>Blender Python 스크립트 작성</td></tr>
+      <tr><td><b>애니메이션</b></td><td>동작 기획과 검수</td><td>구현 대부분</td></tr>
+      <tr><td><b>사운드 · BGM</b></td><td>설계, 선별, 연주 녹음</td><td>음원 제작 스크립트 작성</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="block">
+    <h3 class="sub">검수한 방법</h3>
+    <ol class="stack-list" style="margin-top:14px">
+      <li><span class="no">01</span><span class="txt"><b>만들기 전에 계획서와 확인 기준을 씁니다.</b> 예: 룩 보스 이펙트 1단계는 &ldquo;색·크기·깨진 바닥의 느낌, 겹쳐 재생될 때 시끄럽지 않은가&rdquo;를 보고 다음 단계로 넘어갑니다.</span></li>
+      <li><span class="no">02</span><span class="txt"><b>게임에서 직접 봅니다.</b> 실제 시점에서 확인하고 어긋난 부분을 다시 지시합니다.</span></li>
+      <li><span class="no">03</span><span class="txt"><b>질문을 받으며 기획을 보완합니다.</b> AI에게 초안을 캐묻게 해, 정하지 않은 규칙을 찾아 채웁니다.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="team">
+  <div class="kicker">TEAM · 일망타진</div>
+  <h2 class="title-sm">협업과 회고</h2>
+  <div class="team-wrap"><table class="team-table">
+    <thead><tr><th>이름</th><th>담당</th><th>주요 작업</th></tr></thead>
+    <tbody>
+      <tr class="me"><td><b>김예찬</b></td><td>PM · 기획 · 아트</td><td>GDD와 계획서, 범위 결정, 모델·애니메이션·맵·VFX·사운드, 노션 일정표와 GitHub를 대조해 Slack으로 보고하는 스크럼 도구</td></tr>
+      <tr><td><b>장준혁</b></td><td>UI · 시스템</td><td>UI와 게임 시스템 연동, 구글 시트 데이터 연동, 아티팩트 기반 시스템</td></tr>
+      <tr><td><b>심호승</b></td><td>적 AI · 규칙</td><td>적 AI와 게임 규칙, 기획서 기반 보스 패턴 구현</td></tr>
+      <tr><td><b>임찬영</b></td><td>플레이어 · 밸런스</td><td>조작과 스킬, 스탯 시스템, QA, 플레이 로그 분석과 밸런스 조정</td></tr>
+    </tbody>
+  </table></div>
+  <div class="split2 block">
+    <div class="cell"><h3 class="sub">이어갈 점</h3><p>계획서를 먼저 쓰고 확인 기준을 정한 뒤 착수한 것. 수치를 구글 시트로 빼서 바로 조정한 것.</p></div>
+    <div class="cell"><h3 class="sub">고칠 점</h3><p>보스전 기획이 여러 번 바뀌어 일정이 밀렸습니다. 세부 기획을 더 일찍 확정하고, 혼자 맡은 에셋 범위를 나눠야 합니다.</p></div>
+  </div>
+  <p class="meta" style="margin-top:28px">기획했지만 빌드에 넣지 못한 것: 블랙 킹의 2페이즈와 앞선 보스의 환영을 불러내는 패턴, 보스전 장기전 가속, 성장에 따른 외형 변화.</p>
+</section>
+
+<section class="contact">
+  <h2>더 궁금한 점이 있다면<br>연락 주세요</h2>
+  <div class="contact-row">
+    <div><div class="contact-lbl">EMAIL</div><a class="contact-val" href="mailto:yechann.dev@gmail.com">yechann.dev@gmail.com</a></div>
+    <div><div class="contact-lbl">BACK</div><a class="contact-val" href="../../index.html#work">포트폴리오 홈</a></div>
+  </div>
+  <div class="copyright">© 2026 Kim Yechan</div>
+</section>
+
+</div>
+</body>
+</html>
