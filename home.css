@@ -221,7 +221,6 @@ figcaption b { display: block; color: rgb(255, 255, 255); font-size: 20px; }
 .panel .s > .strip { column-gap: 24px; }
 .panel .s > .strip figure figcaption { padding-left: 0 !important; padding-right: 0; }
 .panel .etc { padding: 0 44px; }
-.s > h3 + .loop { margin-top: 24px; }
 .panel .flow { gap: 12px; }
 .panel .flow span { font-size: clamp(18px, 1.4vw, 21px); padding: 18px clamp(16px, 1.5vw, 24px); }
 @media (prefers-reduced-motion: reduce) {
