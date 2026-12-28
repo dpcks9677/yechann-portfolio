@@ -227,6 +227,7 @@ figcaption b { display: block; color: rgb(255, 255, 255); font-size: 20px; }
 .br > div { border-top: 5px solid var(--c); background: rgb(20, 20, 20); padding: 20px 22px 24px; }
 .br i { display: block; font-style: normal; font-weight: 700; color: var(--c); }
 .br .dm { --c: rgb(255, 255, 255); grid-column: 1 / -1; }
+.s > h3 + .strip { margin-top: 24px !important; }
 .panel .flow { gap: 12px; }
 .panel .flow span { font-size: clamp(18px, 1.4vw, 21px); padding: 18px clamp(16px, 1.5vw, 24px); }
 @media (prefers-reduced-motion: reduce) {
