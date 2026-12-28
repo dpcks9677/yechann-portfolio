@@ -11,6 +11,6 @@ function route(){const [id,k]=location.hash.slice(1).split('/'),m=arts.find(a=>a
  full.inert=!!openId;rail.inert=!openId;$('.cap').forEach(c=>c.inert=!!openId)}
 arts.forEach(m=>{const bs=$('.tabs button',m),go=b=>{tab(m,b.dataset.t);history.replaceState(null,'','#'+m.id.slice(2)+'/'+b.dataset.t);if(scrollY>tabsTop(m))jump(tabsTop(m))};bs.forEach((b,i)=>{b.onclick=()=>go(b);b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=bs[(i+d+bs.length)%bs.length];n.focus();go(n)}}})});
 $('.st2').filter(s=>s.children.length>2).forEach(s=>{const w=document.createElement('div');w.className='stw';s.before(w);w.append(s);
- const [p,n]=[['prev','이전 스틸컷','←',-1],['nxt','다음 스틸컷','→',1]].map(([c,l,t,d])=>{const b=document.createElement('button');b.type='button';b.className=c;b.ariaLabel=l;b.textContent=t;b.onclick=()=>s.scrollBy({left:d*(s.firstElementChild.offsetWidth+6)});w.append(b);return b});
+ const [p,n]=[['prev','이전 스틸컷','←',-1],['nxt','다음 스틸컷','→',1]].map(([c,l,t,d])=>{const b=document.createElement('button');b.type='button';b.className=c;b.ariaLabel=l;b.textContent=t;b.onclick=()=>s.scrollBy({left:d*(s.firstElementChild.offsetWidth+24)});w.append(b);return b});
  const sync=()=>{p.ariaDisabled=s.scrollLeft<2;n.ariaDisabled=s.scrollLeft>s.scrollWidth-s.clientWidth-2};s.onscroll=sync;new ResizeObserver(sync).observe(s)});
 addEventListener('hashchange',route);pick('pawntom');route();

@@ -209,12 +209,20 @@ figcaption b { display: block; color: rgb(255, 255, 255); font-size: 20px; }
 .hn.sk b { color: rgb(255, 179, 92); font-size: 22px; }
 .hn { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; margin: 48px var(--g) 0; font-size: 18px; line-height: 1.65; color: rgb(200, 200, 200); }
 .hn b { display: block; font-size: 26px; color: rgb(255, 255, 255); margin-bottom: 8px; }
-/* 탭 아래 본문은 읽기 좋게 최대 1400px */
-.tabs, .panel { padding-left: max(var(--g), (100% - 1400px) / 2); padding-right: max(var(--g), (100% - 1400px) / 2); }
+/* 맨 위 영상 아래는 모두 최대 1200px */
+.sys, .tabs, .panel { padding-left: max(var(--g), (100% - 1200px) / 2); padding-right: max(var(--g), (100% - 1200px) / 2); }
+.game > .st2, .game > .stw { margin: clamp(64px, 10vh, 110px) max(var(--g), (100% - 1200px) / 2) 0; }
+.st2 { gap: 24px; grid-auto-columns: calc((100% - 24px) / 2); }
+.stw .st2 { margin: 0; }
+.sys > * { --g: 0px; }
+.sys .strip { column-gap: 24px; }
+.sys .strip figure figcaption { padding-left: 0 !important; padding-right: 0; }
 .panel > .s { --g: 0px; }
 .panel .s > .strip { column-gap: 24px; }
 .panel .s > .strip figure figcaption { padding-left: 0 !important; padding-right: 0; }
 .panel .etc { padding: 0 44px; }
+.panel .flow { gap: 12px; }
+.panel .flow span { font-size: clamp(18px, 1.4vw, 21px); padding: 18px clamp(16px, 1.5vw, 24px); }
 @media (prefers-reduced-motion: reduce) {
 *, ::before, ::after { transition: none !important; animation: auto ease 0s 1 normal none running none !important; scroll-behavior: auto !important; }
 }
