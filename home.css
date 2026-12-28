@@ -201,11 +201,17 @@ figcaption b { display: block; color: rgb(255, 255, 255); font-size: 20px; }
 .s .d3 .ax { font-size: 19px; fill: rgb(190, 190, 190); }
 .s > .strip.z img, .s > .strip.q img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .s > .strip.z figure:first-child figcaption, .s > .strip.q figure:first-child figcaption { padding-left: var(--g); }
+.s > .etc { margin-top: 48px; }
+.hn { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; margin: 48px var(--g) 0; font-size: 18px; line-height: 1.65; color: rgb(200, 200, 200); }
+.hn b { display: block; font-size: 26px; color: rgb(255, 255, 255); margin-bottom: 8px; }
 @media (prefers-reduced-motion: reduce) {
 *, ::before, ::after { transition: none !important; animation: auto ease 0s 1 normal none running none !important; scroll-behavior: auto !important; }
 }
 .lk { display: flex; gap: 26px; margin-top: 16px; font-size: 18px; font-weight: 600; }
 .lk a { border-bottom: 2px solid rgb(255, 179, 92); padding-bottom: 3px; }
-.lk a:hover { color: rgb(255, 179, 92); }
+.lk { align-items: center; }
+.lk .play { background: rgb(255, 214, 10); color: rgb(0, 0, 0); border: 0; padding: 10px 18px; font-weight: 700; }
+.lk .play:hover { background: rgb(255, 255, 255); color: rgb(0, 0, 0); }
+.lk a:not(.play):hover { color: rgb(255, 179, 92); }
 #contact .gh { display: flex; gap: 28px; }
 #contact .gh a { margin: 0px; }
