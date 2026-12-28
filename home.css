@@ -193,17 +193,13 @@ figcaption b { display: block; color: rgb(255, 255, 255); font-size: 20px; }
 .flow span { padding: 22px 30px; }
 .next { border: 0px; height: 62vh; }
 .next span { left: var(--g); bottom: 60px; }
-.s > .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin: 52px var(--g) 0; }
-.steps div { font-size: 17px; line-height: 1.5; color: rgb(218, 218, 218); display: flex; flex-direction: column; justify-content: flex-end; height: 230px; }
-.steps i { background: rgb(255, 179, 92); margin-bottom: 14px; flex: none; }
-.steps b { font-size: 21px; color: rgb(255, 255, 255); }
 .s > .loop { width: calc(100% - 2 * var(--g)); margin: 52px var(--g) 0; }
 .s .loop text { font-size: 26px; }
 .two.d3 { grid-template-columns: 1fr 1fr; gap: 60px; }
 .d3 svg { width: 100%; }
 .s .d3 text { font-size: 21px; }
 .s .d3 .ax { font-size: 19px; fill: rgb(190, 190, 190); }
-.s > .strip.z img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.s > .strip.z img, .s > .strip.q img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .s > .strip.z figure:first-child figcaption, .s > .strip.q figure:first-child figcaption { padding-left: var(--g); }
 @media (prefers-reduced-motion: reduce) {
 *, ::before, ::after { transition: none !important; animation: auto ease 0s 1 normal none running none !important; scroll-behavior: auto !important; }
