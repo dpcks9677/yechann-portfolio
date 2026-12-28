@@ -201,7 +201,12 @@ figcaption b { display: block; color: rgb(255, 255, 255); font-size: 20px; }
 .s .d3 .ax { font-size: 19px; fill: rgb(190, 190, 190); }
 .s > .strip.z img, .s > .strip.q img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .s > .strip.z figure:first-child figcaption, .s > .strip.q figure:first-child figcaption { padding-left: var(--g); }
-.s > .etc { margin-top: 48px; }
+.strip .etc { aspect-ratio: 16 / 9; width: 100%; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; padding: 0 var(--g); background: rgb(20, 20, 20); }
+.etc b { font-size: 26px; }
+.etc ul { margin: 14px 0 0; padding: 0; list-style: none; font-size: 20px; line-height: 1.9; color: rgb(218, 218, 218); }
+.s > h3 { padding: 0 var(--g); margin-top: 64px; font-size: 26px; letter-spacing: -0.03em; }
+.s > .hn.sk { grid-template-columns: repeat(4, 1fr); gap: 36px; margin-top: 24px; }
+.hn.sk b { color: rgb(255, 179, 92); font-size: 22px; }
 .hn { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; margin: 48px var(--g) 0; font-size: 18px; line-height: 1.65; color: rgb(200, 200, 200); }
 .hn b { display: block; font-size: 26px; color: rgb(255, 255, 255); margin-bottom: 8px; }
 @media (prefers-reduced-motion: reduce) {
