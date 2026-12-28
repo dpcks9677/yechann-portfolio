@@ -217,6 +217,9 @@ figcaption b { display: block; color: rgb(255, 255, 255); font-size: 20px; }
 .sys > * { --g: 0px; }
 .sys .strip { column-gap: 24px; }
 .sys .strip figure figcaption { padding-left: 0 !important; padding-right: 0; }
+.tabs { gap: clamp(24px, 2.2vw, 36px); }
+.tabs button { font-size: clamp(24px, 1.75vw, 32px); gap: 10px; }
+.tabs small { font-size: clamp(14px, 0.9vw, 16px); }
 .panel > .s { --g: 0px; }
 .panel .s > .strip { column-gap: 24px; }
 .panel .s > .strip figure figcaption { padding-left: 0 !important; padding-right: 0; }
