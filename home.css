@@ -209,6 +209,12 @@ figcaption b { display: block; color: rgb(255, 255, 255); font-size: 20px; }
 .hn.sk b { color: rgb(255, 179, 92); font-size: 22px; }
 .hn { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; margin: 48px var(--g) 0; font-size: 18px; line-height: 1.65; color: rgb(200, 200, 200); }
 .hn b { display: block; font-size: 26px; color: rgb(255, 255, 255); margin-bottom: 8px; }
+/* 탭 아래 본문은 읽기 좋게 최대 1400px */
+.tabs, .panel { padding-left: max(var(--g), (100% - 1400px) / 2); padding-right: max(var(--g), (100% - 1400px) / 2); }
+.panel > .s { --g: 0px; }
+.panel .s > .strip { column-gap: 24px; }
+.panel .s > .strip figure figcaption { padding-left: 0 !important; padding-right: 0; }
+.panel .etc { padding: 0 44px; }
 @media (prefers-reduced-motion: reduce) {
 *, ::before, ::after { transition: none !important; animation: auto ease 0s 1 normal none running none !important; scroll-behavior: auto !important; }
 }
