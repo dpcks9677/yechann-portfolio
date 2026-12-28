@@ -1,248 +1,146 @@
-<!DOCTYPE html>
-<html lang="ko">
+<!DOCTYPE html><html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280">
+<title>게임 기획자 김예찬</title>
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>김예찬 — 게임 기획자 · 개발자</title>
-    <meta name="description" content="기획한 것을 직접 구현하는 게임 기획자 · 개발자 김예찬의 포트폴리오. 판단의 근거와 한계까지 기록합니다.">
-    <meta property="og:title" content="김예찬 — 게임 기획자 · 개발자">
-    <meta property="og:description" content="Pawntom, Shotgun and Run, Multicaster, 증강 요트 다이스, Daily Arrow — 기획부터 개발까지.">
-    <meta property="og:type" content="website">
-    <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
-    <link rel="stylesheet" href="styles.css">
-</head>
+<meta name="description" content="전투와 시스템을 기획하는 게임 기획자 김예찬의 포트폴리오.">
 
+<meta property="og:title" content="게임 기획자 김예찬">
+
+<meta property="og:description" content="Pawntom, Multicaster, Shotgun and Run">
+
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="home.css"></head>
 <body>
-    <div class="shell">
+<aside id="side">
+<div class="full"><div><h1>게임 기획자<br>김예찬</h1><p>전투와 시스템을 기획합니다.<br>개발을 전공해서 직접 만들고 확인합니다.</p></div>
+<div class="list"><a data-g="pawntom" href="#pawntom"><b>Pawntom</b><span>3D 체스 액션<br>PM, 총괄 기획 · 4인 팀</span></a><a data-g="multicaster" href="#multicaster"><b>Multicaster</b><span>웹 로그라이트<br>기획, 개발 · 1인 개발</span></a><a data-g="shotgun-and-run" href="#shotgun-and-run"><b>Shotgun and Run</b><span>2D 탈출 슈터<br>PM, 전체 기획 · 4인 팀</span></a></div><nav><a href="#career">경력</a><a href="#more">다른 게임</a><a href="#contact">연락</a></nav></div>
+<div class="rail"><a class="home" href="#" aria-label="메인으로">←<span>메인</span></a><nav><a data-g="pawntom" href="#pawntom">Pawntom</a><a data-g="multicaster" href="#multicaster">Multicaster</a><a data-g="shotgun-and-run" href="#shotgun-and-run">Shotgun and Run</a></nav></div></aside><div id="view">
+<section id="stage">
+<div class="m" data-g="pawntom"><video class="" src="images/pawntom/battle.mp4" poster="images/pawntom/battle.jpg" muted loop playsinline preload="metadata"></video><a class="cap" href="#pawntom"><span>폰 하나로 체스 군단을 쓸어냅니다<small>보스전 설계, 재생되는 기획서, 그래픽</small></span><em>자세히 보기</em></a>
+<div class="ttl"><div><h1>Pawntom</h1><p class="role"><b>PM, 총괄 기획, 그래픽</b><span>4인 팀</span><span>2026.11.09 — 12.01</span><span>Unity 6</span></p><p class="lk"><a href="https://youtu.be/RTT-oQmTq7U" target="_blank" rel="noopener">트레일러 ↗</a><a href="projects/pawntom/index.html">전체 기록</a></p></div><div class="intro"><p>폰 하나로 체스 군단을 상대하는 3D 액션 게임입니다.</p><p>적은 칸을 따라 움직이고, 나는 스킬마다 다른 기물로 변신합니다.</p><p>25웨이브의 블랙 킹을 쓰러뜨리면 이깁니다.</p></div></div></div>
+<div class="m" data-g="multicaster"><img src="images/multicaster/hero.webp" alt=""><a class="cap" href="#multicaster"><span>클릭 한 번이 마법 여러 번으로 불어납니다<small>스킬 트리 133개, 밸런스를 재는 봇</small></span><em>자세히 보기</em></a>
+<div class="ttl"><div><h1>Multicaster</h1><p class="role"><b>기획, 개발</b><span>1인 개발</span><span>2026.12.22 — 24</span><span>Unity, 웹</span></p><p class="lk"><a href="https://youtu.be/Hi9zyAmNpFc" target="_blank" rel="noopener">트레일러 ↗</a><a href="projects/multicaster/index.html">전체 기록</a></p></div><div class="intro"><p>클릭 한 번이 마법 여러 번으로 불어나는 웹 로그라이트입니다.</p><p>결정체를 깨서 마석을 모으고, 스킬 트리를 채워 점점 강해집니다.</p><p>준비가 됐다고 생각하면 시험을 골라 보스에게 도전합니다.</p></div></div></div>
+<div class="m" data-g="shotgun-and-run"><video class="" src="images/shotgun-and-run/feel-hit.mp4" poster="images/shotgun-and-run/feel-hit.webp" muted loop playsinline preload="metadata"></video><a class="cap" href="#shotgun-and-run"><span>아이템을 모아 12분 안에 탈출합니다<small>던전 맵, 습격 구조, 개발 범위 조정</small></span><em>자세히 보기</em></a>
+<div class="ttl"><div><h1>Shotgun and Run</h1><p class="role"><b>PM, 전체 기획, 레벨 디자인</b><span>4인 팀</span><span>2026.09.17 — 10.14</span><span>Unity 6</span></p><p class="lk"><a href="https://www.youtube.com/watch?v=wpbb_FIQQbo" target="_blank" rel="noopener">트레일러 ↗</a><a href="https://github.com/dpcks9677/shotgun-and-run" target="_blank" rel="noopener">GitHub ↗</a><a href="projects/shotgun-and-run/index.html">전체 기록</a></p></div><div class="intro"><p>던전에서 아이템을 모아 탈출하는 2D 슈터입니다.</p><p>습격은 주기적으로 오고, 갈수록 강해집니다.</p><p>12분이 지나기 전에 빠져나와야 합니다.</p></div></div></div></section><div id="main">
+<section id="career"><h2>경력</h2>
+<div class="cg"><img src="images/profile.webp" alt="김예찬"><dl><dt>2025.02 — 현재</dt><dd>리우스가구 마케팅 매니저</dd><dt>2023.03 — 2024.02</dt><dd>수원대학교 박물관 근로학생</dd><dt>2019.09 — 2020.01</dt><dd>수원대학교 도서관 근로학생</dd></dl><dl><dt>2019.03 — 2025.02</dt><dd>수원대학교 컴퓨터학부 미디어SW</dd><dt>2024.11</dt><dd>TOEIC Speaking IH</dd><dt>도구</dt><dd>Unity, Godot, C#, Python, Photoshop, Illustrator, Premiere Pro</dd></dl></div></section>
+<section id="more"><h2>다른 게임</h2>
+<div class="tiles"><a href="projects/augmented-dice/index.html"><img src="images/tessera.webp" alt=""><b>증강 요트 다이스, Tessera</b><span>주사위 대전 · 1인 개발</span></a><a href="projects/daily-arrow/index.html"><img src="images/home/daily-arrow-grid.png" alt=""><b>Daily Arrow</b><span>반응속도 게임 · 1인, 운영 중</span></a><a href="projects/line-offense/index.html"><img src="images/offense-game.webp" alt=""><b>Project_YEC</b><span>라인 오펜스 · 2인 졸업 작품</span></a></div></section>
+<section id="contact"><a href="mailto:yechann.dev@gmail.com">yechann.dev@gmail.com</a><div class="gh"><a href="blog/index.html">기술 블로그</a><a href="https://github.com/dpcks9677" target="_blank" rel="noopener">GitHub</a></div></section></div>
+<article class="game" data-n="Pawntom" id="v-pawntom" hidden><div class="st2"><img src="images/home/pawntom-hero.jpg" alt="Pawntom 스틸컷"><img src="images/pawntom/boss-queen.jpg" alt="Pawntom 스틸컷"></div>
 
-        <header class="nav">
-            <span class="nav-brand">김예찬</span>
-            <nav class="nav-links"><a href="#about">About</a><a href="#stack">Stack</a><a href="#work">Work</a><a href="#record">Record</a><a href="#contact">Contact</a></nav>
-        </header>
+<section class="sys"><h2>핵심 시스템</h2>
+<div class="strip" style="--n:3">
+<figure><video class="" src="images/pawntom/skill-rook.mp4" poster="images/pawntom/skill-rook.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>기물 변신</b>스킬을 쓰는 순간 그 기물의 행마로 공격합니다.</figcaption></figure>
+<figure><video class="" src="images/pawntom/battle.mp4" poster="images/pawntom/battle.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>박자 전투</b>적은 두 박자에 한 번, 정해진 칸으로만 움직입니다.</figcaption></figure>
+<figure><video class="" src="images/pawntom/boss-knight.mp4" poster="images/pawntom/boss-knight.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>읽고 피하는 보스</b>주황 칸을 보고 피한 뒤 빈틈을 때립니다.</figcaption></figure></div></section>
 
-        <section class="hero">
-            <div class="kicker">GAME DESIGNER · DEVELOPER</div>
-            <h1>기획한 것을<br>직접 구현하는<br>게임 기획자 · 개발자<br><u>김예찬</u>입니다.</h1>
-            <p>컴퓨터공학 전공으로 시스템의 구조를 직접 구상하고, 왜 그렇게 정했는지와 무엇을 아직 검증하지 못했는지까지 기록합니다. 팀 프로젝트에서는 PM과 기획을, 개인 프로젝트에서는 설계와 구현을 맡았습니다.</p>
-            <div class="btn-row"><a class="btn btn-primary" href="projects/pawntom/index.html">대표작: Pawntom</a><a class="btn" href="#work">프로젝트 목록</a><a class="btn"
-                    href="blog/index.html">기술 블로그</a><a class="btn" href="https://github.com/dpcks9677" target="_blank"
-                    rel="noopener">GitHub</a></div>
-        </section>
+<div class="tabs" role="tablist" aria-label="Pawntom 작업"><button role="tab" id="t-pawntom-plan" aria-controls="p-pawntom-plan" data-t="plan">기획<small>보스전, 기획서</small></button><button role="tab" id="t-pawntom-art" aria-controls="p-pawntom-art" data-t="art">아트<small>모델, 맵, 이펙트</small></button><button role="tab" id="t-pawntom-team" aria-controls="p-pawntom-team" data-t="team">팀<small>플레이테스트</small></button></div>
 
-        <section class="section" id="about">
-            <div class="about">
-                <div class="shot about-photo"><img src="images/profile.webp" alt="김예찬 프로필 사진" loading="lazy"
-                        decoding="async"></div>
-                <div>
-                    <div class="kicker">ABOUT</div>
-                    <h2 class="title-sm">기획과 개발을<br>같은 손으로 다룹니다</h2>
-                    <p class="lead" style="margin-top:20px;max-width:620px">수원대학교 미디어SW 전공으로, 게임 및 영상 일러스트 콘텐츠를 직접 만들어
-                        왔습니다.</p>
-                    <p class="lead" style="margin-top:14px;max-width:620px">만들 것을 기획하는 사람과 구현하는 사람 사이의 번역 비용을, 양쪽을 다 할 줄
-                        아는 방식으로 줄입니다. 다양한 시각으로 프로젝트를 바라보고 새롭게 도전합니다.</p>
-                    <div class="idline">
-                        <div><b>김예찬</b> / Kim Yechan</div>
-                        <div>yechann.dev@gmail.com</div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<div class="panel" role="tabpanel" id="p-pawntom-plan" aria-labelledby="t-pawntom-plan" data-t="plan">
+<section class="s"><h2>포위당하는 보스전에서 읽고 피하는 보스전으로</h2><p>원안은 구현과 일정 부담이 커서 개발 첫 주에 다시 설계했습니다.</p>
+<div class="bd">
+<figure style="--c:#777"><svg viewBox="0 0 324 324" width="324" height="324"><rect x="0" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="288" width="34.5" height="34.5" fill="#3b424e"/><circle cx="161.3" cy="161.3" r="12.959999999999999" fill="#fff"/><circle cx="53.3" cy="53.3" r="16.560000000000002" fill="#111" stroke="#fff" stroke-width="2"/><text x="53.3" y="62.3" font-size="26" fill="#fff" text-anchor="middle" font-family="Segoe UI Symbol">♞</text><circle cx="269.3" cy="53.3" r="16.560000000000002" fill="#111" stroke="#fff" stroke-width="2"/><text x="269.3" y="62.3" font-size="26" fill="#fff" text-anchor="middle" font-family="Segoe UI Symbol">♞</text><circle cx="53.3" cy="269.3" r="16.560000000000002" fill="#111" stroke="#fff" stroke-width="2"/><text x="53.3" y="278.3" font-size="26" fill="#fff" text-anchor="middle" font-family="Segoe UI Symbol">♞</text><circle cx="269.3" cy="269.3" r="16.560000000000002" fill="#111" stroke="#fff" stroke-width="2"/><text x="269.3" y="278.3" font-size="26" fill="#fff" text-anchor="middle" font-family="Segoe UI Symbol">♞</text></svg><figcaption><b>원안</b>4기가 진형으로 포위</figcaption></figure><svg class="ar" viewBox="0 0 64 40" aria-hidden="true"><path d="M2 20H56M40 5l17 15-17 15" fill="none" stroke="#ffb35c" stroke-width="5"/></svg>
+<figure style="--c:#f5a64a"><svg viewBox="0 0 324 324" width="324" height="324"><rect x="0" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="144" width="34.5" height="34.5" fill="#f5a64a"/><rect x="108" y="144" width="34.5" height="34.5" fill="#f5a64a"/><rect x="144" y="144" width="34.5" height="34.5" fill="#f5a64a"/><rect x="180" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="180" width="34.5" height="34.5" fill="#f5a64a"/><rect x="108" y="180" width="34.5" height="34.5" fill="#f5a64a"/><rect x="144" y="180" width="34.5" height="34.5" fill="#f5a64a"/><rect x="180" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="216" width="34.5" height="34.5" fill="#f5a64a"/><rect x="108" y="216" width="34.5" height="34.5" fill="#f5a64a"/><rect x="144" y="216" width="34.5" height="34.5" fill="#f5a64a"/><rect x="180" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="288" width="34.5" height="34.5" fill="#3b424e"/><circle cx="161.3" cy="161.3" r="12.959999999999999" fill="#fff"/><circle cx="233.3" cy="89.3" r="16.560000000000002" fill="#111" stroke="#fff" stroke-width="2"/><text x="233.3" y="98.3" font-size="26" fill="#fff" text-anchor="middle" font-family="Segoe UI Symbol">♞</text></svg><figcaption><b>예고</b>착지할 칸이 주황</figcaption></figure>
+<figure style="--c:#e5533d"><svg viewBox="0 0 324 324" width="324" height="324"><rect x="0" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="144" width="34.5" height="34.5" fill="#e5533d"/><rect x="108" y="144" width="34.5" height="34.5" fill="#e5533d"/><rect x="144" y="144" width="34.5" height="34.5" fill="#e5533d"/><rect x="180" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="180" width="34.5" height="34.5" fill="#e5533d"/><rect x="108" y="180" width="34.5" height="34.5" fill="#e5533d"/><rect x="144" y="180" width="34.5" height="34.5" fill="#e5533d"/><rect x="180" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="216" width="34.5" height="34.5" fill="#e5533d"/><rect x="108" y="216" width="34.5" height="34.5" fill="#e5533d"/><rect x="144" y="216" width="34.5" height="34.5" fill="#e5533d"/><rect x="180" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="288" width="34.5" height="34.5" fill="#3b424e"/><circle cx="233.3" cy="161.3" r="12.959999999999999" fill="#fff"/><circle cx="125.3" cy="197.3" r="16.560000000000002" fill="#111" stroke="#fff" stroke-width="2"/><text x="125.3" y="206.3" font-size="26" fill="#fff" text-anchor="middle" font-family="Segoe UI Symbol">♞</text></svg><figcaption><b>타격</b>그 칸이 붉게 터짐</figcaption></figure>
+<figure style="--c:#6fbf86"><svg viewBox="0 0 324 324" width="324" height="324"><rect x="0" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="0" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="0" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="36" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="36" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="72" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="72" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="108" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="108" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="144" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="144" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="180" width="34.5" height="34.5" fill="#6fbf86"/><rect x="144" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="180" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="180" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="216" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="216" width="34.5" height="34.5" fill="#3b424e"/><rect x="0" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="36" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="72" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="108" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="144" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="180" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="216" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="252" y="252" width="34.5" height="34.5" fill="#3b424e"/><rect x="288" y="252" width="34.5" height="34.5" fill="#2a2f38"/><rect x="0" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="36" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="72" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="108" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="144" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="180" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="216" y="288" width="34.5" height="34.5" fill="#3b424e"/><rect x="252" y="288" width="34.5" height="34.5" fill="#2a2f38"/><rect x="288" y="288" width="34.5" height="34.5" fill="#3b424e"/><circle cx="161.3" cy="161.3" r="12.959999999999999" fill="#fff"/><circle cx="125.3" cy="197.3" r="16.560000000000002" fill="#111" stroke="#fff" stroke-width="2"/><text x="125.3" y="206.3" font-size="26" fill="#fff" text-anchor="middle" font-family="Segoe UI Symbol">♞</text></svg><figcaption><b>빈틈</b>플레이어의 공격 차례</figcaption></figure></div></section>
+<section class="s"><h2>보스마다 읽을 것이 다르다</h2>
+<div class="strip q" style="--n:2">
+<figure><video class="" src="images/pawntom/boss-knight.mp4" poster="images/pawntom/boss-knight.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>나이트</b>착지할 자리</figcaption></figure>
+<figure><video class="" src="images/pawntom/boss-bishop.mp4" poster="images/pawntom/boss-bishop.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>비숍</b>위험한 칸의 색</figcaption></figure>
+<figure><video class="" src="images/pawntom/boss-rook.mp4" poster="images/pawntom/boss-rook.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>룩</b>돌진하는 줄</figcaption></figure>
+<figure><video class="" src="images/pawntom/boss-queen.mp4" poster="images/pawntom/boss-queen.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>퀸</b>공격 순서</figcaption></figure></div></section>
+<section class="s"><h2>글 대신 재생되는 기획서</h2><p>개발자가 바로 알아볼 수 있게 보스 패턴을 한 박자씩 재생해 보여줬습니다.</p>
+<div class="two d1">
+<figure><img src="images/home/knight-pattern.png" alt="패턴 재생 문서"><figcaption>기획 문서</figcaption></figure><svg class="ar" viewBox="0 0 64 40" aria-hidden="true"><path d="M2 20H56M40 5l17 15-17 15" fill="none" stroke="#ffb35c" stroke-width="5"/></svg>
+<figure><video class="" src="images/pawntom/boss-knight.mp4" poster="images/pawntom/boss-knight.jpg" muted loop playsinline preload="metadata"></video><figcaption>완성된 보스전 · 구현 심호승</figcaption></figure></div></section></div>
+<div class="panel" role="tabpanel" id="p-pawntom-art" aria-labelledby="t-pawntom-art" data-t="art">
+<section class="s"><h2>기물 모델</h2><p>어두운 판에서도 잘 보이게 진한 외곽선과 카툰 셰이더를 썼습니다. AI 도구로 만들고 게임에서 보며 고쳤습니다.</p><img class="wide" src="images/pawntom/pieces.jpg" alt="나이트와 퀸 모델"></section>
+<section class="s"><h2>맵 5종</h2>
+<div class="strip maps" style="--n:5">
+<figure><div style="background-image:url(images/pawntom/map-forest.jpg)"></div><figcaption>숲</figcaption></figure>
+<figure><div style="background-image:url(images/pawntom/map-ruins.jpg)"></div><figcaption>폐허</figcaption></figure>
+<figure><div style="background-image:url(images/pawntom/map-cave.jpg)"></div><figcaption>동굴</figcaption></figure>
+<figure><div style="background-image:url(images/pawntom/map-battlefield.jpg)"></div><figcaption>전장</figcaption></figure>
+<figure><div style="background-image:url(images/pawntom/map-castle.jpg)"></div><figcaption>성</figcaption></figure></div></section>
+<section class="s"><h2>이펙트의 테두리가 곧 맞는 범위</h2><p>보스마다 색을 다르게 했습니다.</p>
+<div class="strip q" style="--n:2">
+<figure><video class="" src="images/pawntom/boss-knight.mp4" poster="images/pawntom/boss-knight.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>나이트</b>붉은 균열과 파편</figcaption></figure>
+<figure><video class="" src="images/pawntom/boss-bishop.mp4" poster="images/pawntom/boss-bishop.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>비숍</b>푸른 번개</figcaption></figure>
+<figure><video class="" src="images/pawntom/boss-rook.mp4" poster="images/pawntom/boss-rook.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>룩</b>흙먼지와 낙석</figcaption></figure>
+<figure><video class="" src="images/pawntom/boss-queen.mp4" poster="images/pawntom/boss-queen.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>퀸</b>보라색 결정</figcaption></figure></div></section></div>
+<div class="panel" role="tabpanel" id="p-pawntom-team" aria-labelledby="t-pawntom-team" data-t="team">
+<section class="s"><h2>의견마다 고칠지 정했다</h2><p>플레이테스트 의견 9건 중 3건입니다.</p><ul class="fb"><li><span>비숍전이 약하다</span><b class="y">고침</b><span>2기에서 4기로</span></li><li><span>나이트 회피가 어렵다</span><b class="y">고침</b><span>착지할 때 주변에도 피해</span></li><li><span>보스를 때릴 시간이 짧다</span><b>유지</b><span>의도한 설계</span></li></ul></section></div>
 
-        <section class="section" id="stack">
-            <div class="kicker">STACK</div>
-            <div class="split2 rule-top">
-                <div class="cell">
-                    <h3 class="sub">프로그래밍</h3>
-                    <div class="tags"><span class="tag">Unity 6 · C#</span><span class="tag">Godot Engine 4 ·
-                            GDScript</span><span class="tag">PartyKit · Firebase · Supabase</span></div>
-                    <div class="tags"><span class="tag">Python</span><span class="tag">C / C++</span><span
-                            class="tag">HTML5 · CSS3</span><span class="tag">Vanilla JS · Vite</span><span class="tag">AI 코딩 도구 활용</span></div>
-                    <p>FSM · 싱글톤 · 컴포넌트 기반 설계 · 이벤트 드리븐 아키텍처 · 권위 서버 모델</p>
-                </div>
-                <div class="cell">
-                    <h3 class="sub">미디어 · 운영</h3>
-                    <div class="tags"><span class="tag">Photoshop</span><span class="tag">Illustrator</span><span
-                            class="tag">Premiere Pro</span><span class="tag">Notion</span></div>
-                    <p>기획 · 촬영 · 편집 전 과정 단독 수행</p>
-                </div>
-            </div>
-        </section>
+<a class="next" href="#multicaster"><img src="images/multicaster/late-1.webp" alt=""><span>다음 게임<b>Multicaster</b></span></a>
+</article>
+<article class="game" data-n="Multicaster" id="v-multicaster" hidden><div class="st2"><img src="images/multicaster/late-1.webp" alt="Multicaster 스틸컷"><img src="images/multicaster/late-3.webp" alt="Multicaster 스틸컷"></div>
 
-        <section class="section" id="work">
-            <div class="kicker">WORK</div>
-            <h2 class="title-sm">프로젝트</h2>
-            <p class="lead" style="margin-top:14px;max-width:700px">카드를 누르면 프로젝트 소개와 설계 과정을 볼 수 있습니다. 태그는 그 프로젝트에서 맡은 일입니다.</p>
-            <div class="wk">
-                <a class="wk-card wk-feature" href="projects/pawntom/index.html">
-                    <div class="wk-img"><img src="images/pawntom/battle.jpg" alt="Pawntom 플레이 화면" loading="lazy"></div>
-                    <div class="wk-body">
-                        <span class="yr">2026 · 팀 프로젝트 · 대표작</span>
-                        <h3 class="wt">Pawntom</h3>
-                        <p class="wd">3D 체스 핵 앤 슬래시. 4인 팀에서 PM과 총괄 기획을 맡아 전투와 보스전을 설계하고, 연출을 결과물까지 끌고 갔습니다.</p>
-                        <div class="wr"><span class="tag tag-role">PM</span><span class="tag tag-role">총괄 기획</span><span class="tag tag-role">전투 · 보스전</span><span class="tag tag-role">VFX · 모델 · 사운드</span></div>
-                        <span class="go">자세히 보기 →</span>
-                    </div>
-                </a>
-                <a class="wk-card wk-feature" href="projects/shotgun-and-run/index.html">
-                    <div class="wk-img"><img src="images/shotgun-and-run/feel-hit.webp" alt="Shotgun and Run 플레이 화면" loading="lazy"></div>
-                    <div class="wk-body">
-                        <span class="yr">2026 · 팀 프로젝트</span>
-                        <h3 class="wt">Shotgun and Run</h3>
-                        <p class="wd">2D 탑다운 익스트랙션 슈터. 4인 팀에서 PM과 전체 기획을 맡아 시간 제한, 습격 구조, 맵 구조를 설계했습니다.</p>
-                        <div class="wr"><span class="tag tag-role">PM</span><span class="tag tag-role">전체 기획</span><span class="tag tag-role">레벨 디자인</span><span class="tag tag-role">서브 프로그래밍</span></div>
-                        <span class="go">자세히 보기 →</span>
-                    </div>
-                </a>
-                <a class="wk-card wk-feature" href="projects/multicaster/index.html">
-                    <div class="wk-img"><img src="images/multicaster/battle.webp" alt="Multicaster 플레이 화면" loading="lazy"></div>
-                    <div class="wk-body">
-                        <span class="yr">2026 · 1인 개발 · Web</span>
-                        <h3 class="wt">Multicaster</h3>
-                        <p class="wd">클릭 한 번이 마법 여러 번으로 불어나는 웹 로그라이트. 133개 노드의 스킬 트리와 보스 5종을 만들고, 봇으로 밸런스를 맞췄습니다.</p>
-                        <div class="wr"><span class="tag tag-role">기획</span><span class="tag tag-role">개발</span><span class="tag tag-role">밸런스 측정</span><span class="tag tag-role">서버 저장</span></div>
-                        <span class="go">자세히 보기 →</span>
-                    </div>
-                </a>
-                <a class="wk-card wk-pair" href="projects/augmented-dice/index.html">
-                    <div class="pair-head">
-                        <span class="yr">연동 프로젝트 · 1인 개발 · 기획 + 개발</span>
-                        <h3 class="wt">증강 요트 다이스 <span class="pair-arrow">→</span> Tessera</h3>
-                        <p class="wd">같은 룰 엔진으로 이어지는 하나의 프로젝트입니다. 웹에서 룰을 검증한 뒤, 그 룰 엔진을 Unity 6 3D 클라이언트로 이식하고 있습니다.</p>
-                    </div>
-                    <div class="pair-body">
-                        <div class="pair-col">
-                            <div class="wk-img"><img src="images/augmented-dice.webp" alt="증강 요트 다이스 화면" loading="lazy"></div>
-                            <span class="phase-tag">PHASE 1 · 웹 · 배포 중</span>
-                            <h4>증강 요트 다이스</h4>
-                            <p>증강 카드 55종을 얹은 2인 대전 보드게임. 웹 실시간 멀티플레이로 룰을 먼저 검증했습니다.</p>
-                        </div>
-                        <div class="pair-link" aria-hidden="true"><span>룰 엔진 이식</span></div>
-                        <div class="pair-col">
-                            <div class="wk-img"><img src="images/tessera.webp" alt="Tessera 화면" loading="lazy"></div>
-                            <span class="phase-tag">PHASE 2 · Unity 6 · 개발 중</span>
-                            <h4>Tessera</h4>
-                            <p>검증된 룰 엔진을 Unity 6 3D 테이블탑으로 이식 중입니다. 싱글플레이용 주사위 게임도 기획하고 있습니다.</p>
-                        </div>
-                    </div>
-                    <div class="pair-foot"><div class="wr"><span class="tag tag-role">기획</span><span class="tag tag-role">개발</span></div><span class="go">자세히 보기 →</span></div>
-                </a>
-                <a class="wk-card" href="projects/daily-arrow/index.html">
-                    <div class="wk-img"><img src="images/daily-arrow.webp" alt="Daily Arrow 화면" loading="lazy"></div>
-                    <div class="wk-body">
-                        <span class="yr">배포 중 · 1인</span>
-                        <h3 class="wt">Daily Arrow</h3>
-                        <p class="wd">매일 같은 50키 시퀀스로 겨루는 반응속도 랭킹 웹 미니게임.</p>
-                        <div class="wr"><span class="tag tag-role">기획</span><span class="tag tag-role">개발</span><span class="tag tag-role">운영</span></div>
-                        <span class="go">자세히 보기 →</span>
-                    </div>
-                </a>
-                <a class="wk-card" href="projects/line-offense/index.html">
-                    <div class="wk-img"><img src="images/offense-game.webp" alt="라인 오펜스 화면" loading="lazy"></div>
-                    <div class="wk-body">
-                        <span class="yr">2024 · 졸업 · Godot · 2인</span>
-                        <h3 class="wt">Project_YEC</h3>
-                        <p class="wd">횡스크롤 라인 오펜스. 컴포넌트 기반 FSM과 물리 레이어 격리를 구조의 중심에 둔 졸업 프로젝트.</p>
-                        <div class="wr"><span class="tag tag-role">기획</span><span class="tag tag-role">개발</span><span class="tag tag-role">구조 설계</span></div>
-                        <span class="go">자세히 보기 →</span>
-                    </div>
-                </a>
-            </div>
-        </section>
+<section class="sys"><h2>핵심 시스템</h2>
+<div class="strip" style="--n:3">
+<figure><video class="" src="images/home/multicaster-late.mp4" poster="images/home/multicaster-late.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>멀티캐스트</b>스킬 트리 133개를 채울수록 클릭 한 번에 딸려 나오는 마법이 늘어납니다.</figcaption></figure>
+<figure><video class="" src="images/home/multicaster-early.mp4" poster="images/home/multicaster-early.jpg" muted loop playsinline preload="metadata"></video><figcaption><b>마나로 재는 전투</b>클릭하면 마나를 쓰고, 맞히면 일부를 돌려받습니다.</figcaption></figure>
+<figure><div class="icons"><img src="images/multicaster/boss-billiard.webp" alt="빌라드"><img src="images/multicaster/boss-planaria.webp" alt="플라나리아"><img src="images/multicaster/boss-train.webp" alt="트레인"><img src="images/multicaster/boss-pillow.webp" alt="필로우"><img src="images/multicaster/boss-snake.webp" alt="스네이크"></div><figcaption><b>내가 고르는 시험</b>보스 5종에게 언제 도전할지 직접 정합니다.</figcaption></figure></div></section>
 
-        
+<div class="tabs" role="tablist" aria-label="Multicaster 작업"><button role="tab" id="t-multicaster-plan" aria-controls="p-multicaster-plan" data-t="plan">기획<small>규칙, 밸런스</small></button><button role="tab" id="t-multicaster-dev" aria-controls="p-multicaster-dev" data-t="dev">개발<small>밸런스 봇, 최적화</small></button></div>
 
-        
+<div class="panel" role="tabpanel" id="p-multicaster-plan" aria-labelledby="t-multicaster-plan" data-t="plan">
+<section class="s"><h2>마법이 끝없이 이어지지 않게</h2><p>마법이 다른 마법을 다시 부르면 수가 끝없이 늘어납니다. 노드는 클릭에만 반응하게 했습니다.</p>
+<div class="flow"><span class="">클릭</span><i>→</i><span class="">원본 공격</span><i>→</i><span class="hot">노드 발동</span><i>→</i><span class="">추가 공격</span><i>→</i><span class="end">피해만 주고 끝</span></div></section>
+<section class="s"><h2>감으로 정한 수치는 재서 고친다</h2><p>봇에게 전투를 시켜 보니 보스 체력이 최대 2배까지 모자랐습니다.</p><div class="ch"><svg viewBox="0 0 800 352" role="img" aria-label="보스별 필요한 체력. 어림값 대비 빌라드 1.0배, 플라나리아 1.3배, 트레인 2.0배, 필로우 2.0배, 스네이크 1.5배"><g>
+<title>빌라드: 어림값 600 → 측정 후 600</title><rect x="0" y="0" width="800" height="56" fill="transparent"/><text x="140" y="31" text-anchor="end">빌라드</text><path d="M160 8h266.0q4 0 4 4v22q0 4 -4 4h-266.0z" fill="#3987e5"/><text x="442.0" y="31">1.0배</text></g><g>
+<title>플라나리아: 어림값 13,600 → 측정 후 18,000</title><rect x="0" y="62" width="800" height="56" fill="transparent"/><text x="140" y="93" text-anchor="end">플라나리아</text><path d="M160 70h353.4q4 0 4 4v22q0 4 -4 4h-353.4z" fill="#3987e5"/><text x="529.4" y="93">1.3배</text></g><g>
+<title>트레인: 어림값 330,000 → 측정 후 650,000</title><rect x="0" y="124" width="800" height="56" fill="transparent"/><text x="140" y="155" text-anchor="end">트레인</text><path d="M160 132h527.8q4 0 4 4v22q0 4 -4 4h-527.8z" fill="#3987e5"/><text x="703.8" y="155">2.0배</text></g><g>
+<title>필로우: 어림값 1,900,000 → 측정 후 3,800,000</title><rect x="0" y="186" width="800" height="56" fill="transparent"/><text x="140" y="217" text-anchor="end">필로우</text><path d="M160 194h536.0q4 0 4 4v22q0 4 -4 4h-536.0z" fill="#3987e5"/><text x="712.0" y="217">2.0배</text></g><g>
+<title>스네이크: 어림값 27,000,000 → 측정 후 41,000,000</title><rect x="0" y="248" width="800" height="56" fill="transparent"/><text x="140" y="279" text-anchor="end">스네이크</text><path d="M160 256h406.0q4 0 4 4v22q0 4 -4 4h-406.0z" fill="#3987e5"/><text x="582.0" y="279">1.5배</text></g><path d="M430 0V316" stroke="#fff" stroke-width="2"/><text x="430" y="344" text-anchor="middle">어림값</text></svg></div><p class="note">어림값을 1로 봤을 때 필요한 체력. 보스 5종을 넣을 때 측정했습니다.</p></section>
+<section class="s"><h2>움직임으로 구분하는 보스 5종</h2>
+<div class="strip" style="--n:5">
+<figure><img class="ic" src="images/multicaster/boss-billiard.webp" alt=""><figcaption><b>빌라드</b>벽에 튕김</figcaption></figure>
+<figure><img class="ic" src="images/multicaster/boss-planaria.webp" alt=""><figcaption><b>플라나리아</b>둘로 나뉨</figcaption></figure>
+<figure><img class="ic" src="images/multicaster/boss-train.webp" alt=""><figcaption><b>트레인</b>한 줄로 이동</figcaption></figure>
+<figure><img class="ic" src="images/multicaster/boss-pillow.webp" alt=""><figcaption><b>필로우</b>쌓였다 흩어짐</figcaption></figure>
+<figure><img class="ic" src="images/multicaster/boss-snake.webp" alt=""><figcaption><b>스네이크</b>땅에서 솟음</figcaption></figure></div></section></div>
+<div class="panel" role="tabpanel" id="p-multicaster-dev" aria-labelledby="t-multicaster-dev" data-t="dev">
+<section class="s"><h2>봇도 실제 게임과 같은 코드로 싸운다</h2><p>전투 순서를 한 곳에서 관리해서, 봇이 같은 전투를 빠르게 반복할 수 있습니다.</p>
+<div class="flow"><span class="hot">전투 코드 하나</span><i>→</i><span class="">사람이 플레이 / 봇이 반복</span><i>→</i><span class="end">같은 결과 기준으로 비교</span></div></section>
+<section class="s"><h2>순간적으로 느려지는 구간을 줄였다</h2><p>폭발과 숫자 표시를 새로 만들지 않고 다시 쓰게 바꿨습니다.</p><div class="bars"><div class="bar"><b>프레임마다 새로 쓰는 메모리</b><div><i style="width:72.0%;background:#8a8a8a"></i><span>적용 전 8.75KB</span></div><div><i style="width:8.2%;background:#3987e5"></i><span>적용 후 1.0KB</span></div></div><div class="bar"><b>가장 느린 1% 프레임</b><div><i style="width:72.0%;background:#8a8a8a"></i><span>적용 전 25ms</span></div><div><i style="width:51.8%;background:#3987e5"></i><span>적용 후 18ms</span></div></div></div><p class="note">2026.12.22 측정. 웹 개발 빌드, 보스 5종을 넣기 전.</p></section>
+<section class="s"><h2>수치는 다시 빌드하지 않고 고친다</h2>
+<div class="flow"><span class="">서버의 노드, 보스, 카드 수치</span><i>→</i><span class="">게임이 읽음</span><i>→</i><span class="end">바로 밸런스 수정</span></div></section></div>
 
-        
+<a class="next" href="#shotgun-and-run"><img src="images/home/shotgun-still.jpg" alt=""><span>다음 게임<b>Shotgun and Run</b></span></a>
+</article>
+<article class="game" data-n="Shotgun and Run" id="v-shotgun-and-run" hidden><div class="st2"><img src="images/home/shotgun-still.jpg" alt="Shotgun and Run 스틸컷"><img src="images/shotgun-and-run/hero-bg.webp" alt="Shotgun and Run 스틸컷"></div>
 
-        <!-- MEDIA 섹션: 이미지 4컷 준비되면 주석 해제 (README 참고)
-        <section class="section" id="media">
-            <div class="kicker">MEDIA</div>
-            <h2 class="title-sm">기획 · 촬영 · 편집을 직접</h2>
-            <div class="media-grid">
-                <figure>
-                    <div class="skel"><span class="skel-label">브이로그 썸네일</span></div>
-                    <figcaption>
-                        <div class="cap-t">브이로그 프로젝트</div>
-                        <div class="cap-m">벚꽃편 · 베트남 4부작<br>2023.04 — · YouTube</div>
-                    </figcaption>
-                </figure>
-                <figure>
-                    <div class="skel"><span class="skel-label">카드뉴스</span></div>
-                    <figcaption>
-                        <div class="cap-t">홍보 카드뉴스</div>
-                        <div class="cap-m">찬양팀 홍보 · Instagram<br>2023.09</div>
-                    </figcaption>
-                </figure>
-                <figure>
-                    <div class="skel"><span class="skel-label">숏폼 스틸</span></div>
-                    <figcaption>
-                        <div class="cap-t">숏폼 릴스</div>
-                        <div class="cap-m">밴드 연주 · 모집 공고<br>2024.05 / 2024.12</div>
-                    </figcaption>
-                </figure>
-                <figure>
-                    <div class="skel"><span class="skel-label">일러스트</span></div>
-                    <figcaption>
-                        <div class="cap-t">일러스트 작업</div>
-                        <div class="cap-m">선교팀 그래픽<br>Illustrator</div>
-                    </figcaption>
-                </figure>
-            </div>
-        </section>
-        -->
+<section class="sys"><h2>핵심 시스템</h2>
+<div class="strip" style="--n:3">
+<figure><video class="" src="images/shotgun-and-run/feel-hit.mp4" poster="images/shotgun-and-run/feel-hit.webp" muted loop playsinline preload="metadata"></video><figcaption><b>12분 제한</b>시간을 넘기면 체력이 반으로 줄고 느려집니다.</figcaption></figure>
+<figure><video class="" src="images/shotgun-and-run/feel-vignette.mp4" poster="images/shotgun-and-run/feel-vignette.webp" muted loop playsinline preload="metadata"></video><figcaption><b>끝까지 쫓는 습격</b>피하기만 하면 적이 계속 쌓입니다.</figcaption></figure>
+<figure><img src="images/shotgun-and-run/map-ingame.webp" alt="게임 안의 지도"><figcaption><b>구역마다 다른 재료</b>부품 하나를 만들려면 두 구역 이상을 돌아야 합니다.</figcaption></figure></div></section>
 
-        <section class="section" id="record">
-            <div class="kicker">RECORD</div>
-            <div class="record">
-                <div>
-                    <h3 class="sub">학력</h3>
-                    <div class="row ruled"><span class="when">2019.03 — 2025.02</span><span class="what">수원대학교 ICT융합대학
-                            컴퓨터학부<small>미디어SW 전공 · 학점 3.71 / 4.5 · 졸업</small></span></div>
-                    <div class="row"><span class="when">2016.03 — 2019.02</span><span class="what">상록고등학교 자연계열 졸업</span>
-                    </div>
-                </div>
-                <div>
-                    <h3 class="sub">경력</h3>
-                    <div class="row ruled"><span class="when">2025.02 — 현재</span><span class="what">리우스가구 · 마케팅
-                            매니저<small>매장 SNS·광고 운영, 배송·재고 DB 구축</small></span></div>
-                    <div class="row ruled"><span class="when">2023.03 — 2024.02</span><span class="what">수원대학교 부속박물관
-                            근로학생<small>수장고 작업 및 서류 보조</small></span></div>
-                    <div class="row"><span class="when">2019.09 — 2020.01</span><span class="what">수원대학교 도서관
-                            근로학생<small>도서 대출 및 서가·정기간행물 관리</small></span></div>
-                </div>
-                <div>
-                    <h3 class="sub">자격 · 어학</h3>
-                    <div class="row ruled"><span class="when">2024.11</span><span class="what">TOEIC Speaking IH (140) ·
-                            ETS</span></div>
-                    <div class="row"><span class="when">2025.05</span><span class="what">운전면허 1종 보통 (자동)</span></div>
-                </div>
-                <div>
-                    <h3 class="sub">병역</h3>
-                    <div class="row"><span class="when">2021.01 — 2022.07</span><span class="what">육군 병장 만기
-                            전역<small>전술C4I 운용병</small></span></div>
-                </div>
-            </div>
-        </section>
+<div class="tabs" role="tablist" aria-label="Shotgun and Run 작업"><button role="tab" id="t-shotgun-and-run-plan" aria-controls="p-shotgun-and-run-plan" data-t="plan">기획<small>시간, 습격</small></button><button role="tab" id="t-shotgun-and-run-level" aria-controls="p-shotgun-and-run-level" data-t="level">레벨 디자인<small>던전 맵</small></button><button role="tab" id="t-shotgun-and-run-team" aria-controls="p-shotgun-and-run-team" data-t="team">팀<small>범위 조정, 협업</small></button></div>
 
-        <section class="contact" id="contact">
-            <h2>함께 만들 것이 있다면<br>연락 주세요</h2>
-            <div class="contact-row">
-                <div>
-                    <div class="contact-lbl">EMAIL</div><a class="contact-val"
-                        href="mailto:yechann.dev@gmail.com">yechann.dev@gmail.com</a>
-                </div>
-                <div>
-                    <div class="contact-lbl">GITHUB</div><a class="contact-val" href="https://github.com/dpcks9677"
-                        target="_blank" rel="noopener">github.com/dpcks9677</a>
-                </div>
-            </div>
-            <div class="copyright">© 2026 Kim Yechan</div>
-        </section>
+<div class="panel" role="tabpanel" id="p-shotgun-and-run-plan" aria-labelledby="t-shotgun-and-run-plan" data-t="plan">
+<section class="s"><h2>습격 사이에 모을 시간을 준다</h2><p>습격이 잦으면 아이템을 모을 틈이 없다고 보고 3분을 늘렸습니다. 대신 습격은 갈수록 강해집니다.</p><div class="ch"><svg viewBox="0 0 1010 250" role="img" aria-label="제한 시간 9분에서 12분으로 변경"><rect x="0" y="34" width="684" height="26" fill="#4a4a4a"/><circle cx="152" cy="47" r="13" fill="#e5533d"/><circle cx="304" cy="47" r="13" fill="#e5533d"/><circle cx="456" cy="47" r="13" fill="#e5533d"/><circle cx="608" cy="47" r="13" fill="#e5533d"/><text x="698" y="56">9분</text><g transform="translate(0,125)"><rect x="0" y="34" width="912" height="26" fill="#4a4a4a"/><circle cx="197.6" cy="47" r="11" fill="#e5533d"/><circle cx="395.2" cy="47" r="16" fill="#e5533d"/><circle cx="608" cy="47" r="22" fill="#e5533d"/><circle cx="813.1999999999999" cy="47" r="28" fill="#e5533d"/><text x="926" y="56">12분</text></g></svg></div><p class="note">붉은 점이 습격입니다. 바꾼 뒤에는 2분 20초~3분마다 무작위로 와서, 점의 위치는 예시입니다.</p></section></div>
+<div class="panel" role="tabpanel" id="p-shotgun-and-run-level" aria-labelledby="t-shotgun-and-run-level" data-t="level">
+<section class="s"><h2>걸어 보고 맵을 다시 그린다</h2><p>복도를 달리는 동선이 지루해서 싸울 수 있는 방으로 바꿨습니다.</p>
+<div class="two d2">
+<figure><svg viewBox="0 0 520 250" role="img" aria-label="복도로 이어진 두 구역"><rect x="0" y="45" width="130" height="160" fill="#76a878"/><rect x="390" y="45" width="130" height="160" fill="#76a878"/><rect x="130" y="109" width="260" height="32" fill="#66666e"/><path d="M150 125H366M350 112l17 13-17 13" fill="none" stroke="#fff" stroke-width="4"/></svg><figcaption>처음</figcaption></figure><svg class="ar" viewBox="0 0 64 40" aria-hidden="true"><path d="M2 20H56M40 5l17 15-17 15" fill="none" stroke="#ffb35c" stroke-width="5"/></svg>
+<figure><svg viewBox="0 0 520 250" role="img" aria-label="방으로 이어진 두 구역"><rect x="0" y="45" width="130" height="160" fill="#76a878"/><rect x="390" y="45" width="130" height="160" fill="#76a878"/><rect x="130" y="109" width="260" height="32" fill="#66666e"/><rect x="160" y="15" width="200" height="220" fill="#b39b80"/><g fill="#40362c"><rect x="192" y="50" width="52" height="40"/><rect x="280" y="92" width="44" height="62"/><rect x="196" y="160" width="60" height="38"/></g><path d="M150 125H220C265 125 252 62 280 62C342 62 346 80 346 108C346 122 350 125 370 125M354 112l17 13-17 13" fill="none" stroke="#fff" stroke-width="4"/></svg><figcaption>바꾼 뒤</figcaption></figure></div></section>
+<section class="s"><h2>초안에서 게임까지</h2>
+<div class="strip big" style="--n:2">
+<figure><img src="images/shotgun-and-run/map-draft-v21.webp" alt="도형으로 그린 맵 초안"><figcaption>맵 초안</figcaption></figure>
+<figure><img src="images/shotgun-and-run/map-ingame.webp" alt="게임 안의 지도"><figcaption>게임 안의 지도</figcaption></figure></div></section></div>
+<div class="panel" role="tabpanel" id="p-shotgun-and-run-team" aria-labelledby="t-shotgun-and-run-team" data-t="team">
+<section class="s"><h2>보스를 빼고 한 판을 완성했다</h2><p>4주 안에 전부 만들 수 없어서 출격부터 탈출까지를 먼저 끝냈습니다.</p>
+<div class="flow"><span class="end">출격</span><i>→</i><span class="end">파밍과 전투</span><i>→</i><span class="end">탈출</span></div>
+<div class="flow cut"><span>보스전</span><i>→</i><span>강한 일반 적 2종이 일부 대신</span></div></section>
+<section class="s"><h2>적 배치는 가장 잘 아는 팀원에게</h2><p>적 AI를 만든 팀원이 밸런스에 더 익숙해서 상세 설계를 맡겼습니다.</p>
+<div class="flow"><span class="hot">배치 틀 · 김예찬</span><i>→</i><span class="">상세 설계 · 적 AI 담당</span><i>→</i><span class="end">함께 검토</span></div></section>
+<section class="s"><h2>QA 의견 79건을 급한 순서로</h2>
+<div class="flow"><span class="">의견 79건</span><i>→</i><span class="hot">진행을 막는 버그 먼저</span><i>→</i><span class="end">난이도를 해치지 않는 의견 반영</span></div></section></div>
 
-    </div>
-</body>
-
-</html>
+<a class="next" href="#pawntom"><img src="images/home/pawntom-hero.jpg" alt=""><span>다음 게임<b>Pawntom</b></span></a>
+</article></div>
+<script src="home.js"></script></body></html>
